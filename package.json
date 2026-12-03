@@ -15,8 +15,8 @@
     "astro": "^7.4.13",
     "remark-github-blockquote-alert": "^2.1.1",
     "remark-smartypants": "^3.0.0",
-    "satori": "^0.63.2",
-    "sharp": "^0.35.5"
+    "satori": "^0.64.2",
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "gh-pages": "6.3.0",
